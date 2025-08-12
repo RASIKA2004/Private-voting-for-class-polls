@@ -45,9 +45,10 @@ To provide a **simple, auditable, and privacy-preserving** voting mechanism for 
 (To be filled after deployment)
 
 Example format after deployment:
-`ST...your-address...your-contract.private-voting`
+`ST3W725294KH5J20TWDRM9HW0828ZZ53T4FYEF9K7.voting-class-polls`
 
----
+-<img width="805" height="564" alt="image" src="https://github.com/user-attachments/assets/64837bbd-4b2d-4b9e-8f93-f95fc111bd36" />
+--
 
 ## Contract: Clarity source (2 public functions)
 
